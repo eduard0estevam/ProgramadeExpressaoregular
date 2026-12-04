@@ -33,7 +33,7 @@ O script está contido em um único arquivo .php dividido em três partes princi
 
         A função inspecionarTeste(elemento) lê atributos dinâmicos injetados pelo PHP e renderiza os detalhes da validação no painel lateral sem recarregar a página.
 
-🚀 Como Usar
+Como Usar
 Pré-requisitos
 
 Para executar este arquivo, você precisará de um servidor web local com suporte a PHP configurado (como XAMPP, Laragon, Docker ou o servidor embutido do PHP).
